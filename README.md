@@ -1,96 +1,141 @@
-<div align="center">
+ <div align="center">
 
-<!-- Animated waving hand -->
-<img src="https://iam-weijie.github.io/wave/hand-emoji.svg" width="60" alt="waving hand" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:050505,50:101b2d,100:0077b6&text=PANDA&fontColor=ffffff&fontSize=42&fontAlignY=45&animation=fadeIn" width="100%" />
 
-### Hi, I'm **Rajsekhar Panda** 
+<br/>
 
-<!-- Typing animation -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Electronics+%26+Communication+Engineering+Student;Embedded+Systems+%7C+HMI+%7C+System+Design;Antenna+%26+Propagation+%7C+Cryptography;73+%26+keep+debugging)](https://git.io/typing-svg)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=650&lines=Electronics+%26+Communication+Engineering;Embedded+Systems+%7C+Hardware+Design;Antennas+%26+Electromagnetic+Theory;Signal+Processing+%7C+Secure+Systems;73+%26+Keep+Debugging." alt="Typing SVG" />
 
-**📍** West Bengal · Himachal Pradesh · India
+<br/>
+
+**ECE Undergraduate · Embedded Systems Enthusiast · Hardware Explorer**
+
+📍 West Bengal, India · Himachal Pradesh, India
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/panda-rajsekhar)
+[![Instagram](https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://www.instagram.com/rspand.a/)
+[![Unsplash](https://img.shields.io/badge/Unsplash-0d1117?style=for-the-badge&logo=unsplash&logoColor=white)](https://unsplash.com/@rspanda)
 
 </div>
 
 ---
 
-### Interests
-- Embedded Systems / HMI
-- System Design
-- Antenna & Propagation Theory
-- Cryptography & Secure Systems
+## `01 / Areas of Interest`
+
+<table>
+<tr>
+<td width="50%">
+
+**⚡ Embedded Engineering**
+- Microcontrollers & Firmware
+- Hardware Interfaces
+- Human-Machine Interaction
+- Real-time Systems
+
+</td>
+<td width="50%">
+
+**📡 Communication & RF**
+- Antenna Design
+- Electromagnetic Propagation
+- Digital Signal Processing
+- Wireless Communication
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+**⌘ Systems Engineering**
+- System Architecture
 - Performance Engineering
+- Linux & Low-level Programming
+- Hardware-Software Integration
+
+</td>
+<td width="50%">
+
+**🔐 Computational Systems**
+- Cryptography
+- Secure Systems
+- Digital Logic Design
+- Computational Exploration
+
+</td>
+</tr>
+</table>
 
 ---
 
-###  Tech Stack
+## `02 / Technical Arsenal`
 
-#### Languages
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,bash,lua,matlab,julia&perline=9" />
-  </a>
+**Languages & Scripting**
+
+<p>
+<img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,bash,lua,matlab,julia&perline=9" />
 </p>
 
-#### Frameworks & Libraries
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,nextjs,svelte,django,opencv,qt&perline=6" />
-  </a>
+**Frameworks & Libraries**
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,svelte,django,opencv,qt&perline=6" />
 </p>
 
-#### Systems & OS
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=linux,ubuntu,arch,kali,bsd,raspberrypi&perline=6" />
-  </a>
+**Systems & Environments**
+
+<p>
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,arch,kali,bsd,raspberrypi&perline=6" />
 </p>
 
-#### Hardware
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=arduino,raspberrypi&perline=4" />
-  </a>
+**Hardware & Engineering**
+
+<p>
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi&perline=4" />
 </p>
 
-> **Also working with:** Assembly · Verilog · STM32
+> Also exploring: **Verilog · ARM Assembly · STM32 · MicroPython · HFSS · OpenEMS · GNU Octave**
 
 ---
 
-###  Projects
+## `03 / Selected Work`
 
-- **[RaspberryPi-Pico](https://github.com/panda-rajsekhar)** — Embedded experiments on Pi Pico, curated like a handbook
-- **[GnuOctave](https://github.com/panda-rajsekhar)** — Engineering scripts (MATLAB / Octave)
+### 📘 Raspberry Pi Pico — Digital Handbook
+
+A collection of practical embedded systems experiments, documented as a structured learning handbook.
+
+- MicroPython-based development
+- Peripheral interfacing and communication protocols
+- Hardware-tested experiments with wiring and code
+
+[↗ Explore Repository](https://github.com/panda-rajsekhar/RaspberryPi-Pico)
+
+### ∑ Engineering & Computational Work
+
+Exploring numerical computation, simulation and engineering problem-solving through MATLAB-compatible tools and open-source environments.
+
+[↗ Explore GitHub](https://github.com/panda-rajsekhar)
 
 ---
 
-###  Collaboration
+## `04 / Collaboration`
 
-Open to hardware/software projects, systems design, and security research.
+Interested in collaborating on:
+
+- Embedded and hardware-oriented projects
+- System design and engineering
+- Communication and RF systems
+- Open-source engineering tools
+- Security and low-level computing
 
 ---
-
-### 🔗 Connect with me
-
-<p align="center">
-  <a href="https://github.com/panda-rajsekhar">
-    <img src="https://skillicons.dev/icons?i=github" />
-  </a>
-  &nbsp;
-  <a href="https://www.instagram.com/rspand.a/">
-    <img src="https://skillicons.dev/icons?i=instagram" />
-  </a>
-  &nbsp;
-  <a href="https://unsplash.com/@rspanda" title="Unsplash">
-    <img src="https://img.icons8.com/fluency/48/camera.png" width="48" height="48" alt="Unsplash" />
-  </a>
-</p>
 
 <div align="center">
 
-**73 & keep debugging** 🛠️
+### `EST. 2004 · ALWAYS IN DEBUG MODE`
 
-<!-- Optional fun coding GIF (you can remove if you want cleaner look) -->
-<img src="https://media.giphy.com/media/L1R1EAAnnYxzK/giphy.gif" width="280" alt="coding gif" />
+<br/>
 
-</div>
+**73 & KEEP DEBUGGING.** ⚡
+
